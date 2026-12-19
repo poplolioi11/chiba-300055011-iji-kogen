@@ -2,7 +2,8 @@
   "frames": 53,
   "marginal_boxes": 6,
   "units": 859,
-  "marked_groups": 2,
+  "marked_groups": 75,
   "gap_signs": 0,
-  "annotation_rows": 53
+  "annotation_rows": 73,
+  "decisions": 1888
 }
